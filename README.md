@@ -34,7 +34,8 @@ ROS 2ワークスペースの `src` ディレクトリにクローンしてビ�
 $ mkdir -p ~/ros2_ws/src
 $cd ~/ros2_ws/src$ git clone [https://github.com/kumiyuzu/multi_sensor_kf.git](https://github.com/kumiyuzu/multi_sensor_kf.git)
 $cd ~/ros2_ws$ source /opt/ros/jazzy/setup.bash
-$colcon build --packages-select multi_sensor_kf$ source install/setup.bash
+$colcon build --packages-select multi_sensor_kf
+$ source install/setup.bash
 ```
 
 ## 実行方法
